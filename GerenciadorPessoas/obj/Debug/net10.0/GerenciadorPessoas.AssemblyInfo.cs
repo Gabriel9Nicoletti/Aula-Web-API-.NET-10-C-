@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GerenciadorPessoas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c208ae9c8ed6d83367522f09dafe9a171da425d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25952ecbcce29a5ad69f2a0fba4cc66baa8d1f01")]
 [assembly: System.Reflection.AssemblyProductAttribute("GerenciadorPessoas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GerenciadorPessoas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
